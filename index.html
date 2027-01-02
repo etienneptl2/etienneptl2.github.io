@@ -173,6 +173,26 @@
     .goal { rotate: -1deg; }
   }
 
+  /* Coming soon: Stockey, in the night colours of its new icon. */
+  .soon {
+    position: relative; overflow: hidden;
+    display: flex; align-items: center; gap: 24px;
+    padding: 36px 32px; border-radius: 28px;
+    background: linear-gradient(150deg, #2A1F47, #130E20);
+    border: 1px solid var(--border); box-shadow: var(--shadow);
+    color: #FFFFFF;
+  }
+  .soon > img { position: relative; flex: none; width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 10px 32px rgba(140, 82, 255, 0.45); }
+  .soon > div { position: relative; }
+  .soon h3 { margin: 0 0 6px; font-size: clamp(28px, 4.5vw, 40px); line-height: 1.1; letter-spacing: -0.025em; }
+  .soon p { margin: 0; text-wrap: balance; color: #CDB6FF; font-size: clamp(17px, 2vw, 19px); }
+  /* The folded S, oversized and faint. Decorative. */
+  .soon > svg { position: absolute; right: 56px; top: -40px; height: 260px; opacity: 0.12; rotate: 8deg; pointer-events: none; }
+  @media (max-width: 640px) {
+    .soon { flex-direction: column; align-items: flex-start; gap: 18px; padding: 28px 22px; }
+    .soon > svg { right: -8px; top: -24px; height: 170px; }
+  }
+
   /* App grid */
   .apps { display: grid; grid-template-columns: 1fr; gap: 16px; }
   @media (min-width: 640px) { .apps { grid-template-columns: repeat(2, 1fr); } }
@@ -248,6 +268,21 @@
           <span class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--bg)" stroke-width="5"/><circle cx="18" cy="18" r="15" fill="none" stroke="var(--budgie-pos)" stroke-width="5" stroke-linecap="round" stroke-dasharray="58.4 94.2"/></svg><b>62%</b></span>
           <span class="grow"><span class="name">🌴 Holiday</span><br><span class="meta">$1,240 of $2,000</span></span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="soon-title">
+    <p class="eyebrow">Coming soon</p>
+    <div class="soon">
+      <svg viewBox="284 183 456 658" aria-hidden="true" stroke-width="28" stroke-linejoin="round">
+        <path d="M298 333L726 533V691L298 491Z" fill="#8C52FF" stroke="#8C52FF"/>
+        <path d="M298 333L726 197V355L298 491ZM298 669L726 533V691L298 827Z" fill="#FFFFFF" stroke="#FFFFFF"/>
+      </svg>
+      <img src="apps/stockey.png" width="84" height="84" alt="">
+      <div>
+        <h3 id="soon-title">Stockey, reimagined.</h3>
+        <p>Rebuilt from the ground up. More soon.</p>
       </div>
     </div>
   </section>
